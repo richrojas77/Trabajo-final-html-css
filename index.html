@@ -31,30 +31,84 @@
     <!-- CONTENEDOR PRINCIPAL -->
     <main class="max-w-6xl mx-auto bg-fondo min-h-screen px-6 md:px-10">
 
-        <!-- NAVBAR -->
-        <header class="flex items-center justify-between py-5 border-b border-gray-800">
+       
+<header class="flex items-center justify-between py-5 border-b border-gray-800 relative">
 
-            <!-- LOGO -->
-            <a href="#" class="text-2xl font-bold">
-                R<span class="text-blue-500">R</span>
-            </a>
+    <!-- LOGO -->
+    <a href="#" class="text-2xl font-bold">
+        R<span class="text-blue-500">R</span>
+    </a>
 
-            <!-- MENU -->
-            <nav class="hidden md:flex items-center gap-8 text-sm text-gray-300">
-                <ul>
-                <a href="#sobre-mi" class="hover:text-blue-400 transition">Sobre mí</a>
-                <a href="proyectos.html" class="hover:text-blue-400 transition">Proyectos</a>
-                <a href="contacto.html" class="hover:text-blue-400 transition">Contacto</a>
-                </ul>
-            </nav>
+    <!-- MENU DESKTOP -->
+    <nav class="hidden md:flex items-center gap-8 text-sm text-gray-300">
+        <a href="#sobre-mi" class="hover:text-blue-400 transition">Sobre mí</a>
+        <a href="proyectos.html" class="hover:text-blue-400 transition">Proyectos</a>
+        <a href="contacto.html" class="hover:text-blue-400 transition">Contacto</a>
+    </nav>
 
-            <!-- BOTON CV -->
-            <a href="cv.pdf" download
-                class="bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-md text-sm">
-                ↓ CV
-            </a>
+    <!-- BOTON CV -->
+    <a href="cv.pdf" download
+        class="hidden md:block bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-md text-sm">
+        ↓ CV
+    </a>
 
-        </header>
+    <!-- BOTON HAMBURGUESA -->
+    <button id="btnMenu"
+        class="md:hidden text-white text-3xl focus:outline-none"
+        aria-label="Abrir menú">
+        ☰
+    </button>
+
+    <!-- MENU MOVIL -->
+    <nav id="menuMovil"
+        class="hidden absolute top-full left-0 w-full bg-slate-900 border-t border-gray-700 p-5 flex-col gap-5 text-gray-300 z-50">
+
+        <a href="#sobre-mi" class="hover:text-blue-400 transition">Sobre mí</a>
+
+        <a href="proyectos.html" class="hover:text-blue-400 transition">Proyectos</a>
+
+        <a href="contacto.html" class="hover:text-blue-400 transition">Contacto</a>
+
+        <a href="cv.pdf" download
+            class="bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-md text-center">
+            ↓ Descargar CV
+        </a>
+
+    </nav>
+
+</header>
+
+<!-- JAVASCRIPT -->
+<script>
+    const btnMenu = document.getElementById("btnMenu");
+    const menuMovil = document.getElementById("menuMovil");
+
+    btnMenu.addEventListener("click", () => {
+
+        menuMovil.classList.toggle("hidden");
+        menuMovil.classList.toggle("flex");
+
+        // Cambiar icono
+        if (menuMovil.classList.contains("hidden")) {
+            btnMenu.textContent = "☰";
+        } else {
+            btnMenu.textContent = "✕";
+        }
+
+    });
+
+    // Cerrar menú al seleccionar una opción
+    menuMovil.querySelectorAll("a").forEach(enlace => {
+        enlace.addEventListener("click", () => {
+            menuMovil.classList.add("hidden");
+            menuMovil.classList.remove("flex");
+            btnMenu.textContent = "☰";
+        });
+    });
+</script>
+
+
+        
 
 
         <!-- SECCION SOBRE MI -->
