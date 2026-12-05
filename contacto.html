@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RR | Contacto</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white min-h-screen">
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="max-w-6xl mx-auto px-6 md:px-10">
+
+        <!-- HEADER -->
+        <header class="flex items-center justify-between py-6 border-b border-slate-800">
+
+            <!-- LOGO -->
+            <a href="index.html" class="text-3xl font-bold tracking-wider">
+                R<span class="text-blue-500">R</span>
+            </a>
+
+            <!-- MENU -->
+            <nav class="hidden md:flex items-center gap-8 text-sm text-gray-300">
+
+                <a href="index.html" class="hover:text-blue-400 transition">
+                    Inicio
+                </a>
+
+                <a href="index.html#sobre-mi" class="hover:text-blue-400 transition">
+                    Sobre mí
+                </a>
+
+                <a href="proyectos.html" class="hover:text-blue-400 transition">
+                    Proyectos
+                </a>
+
+            </nav>
+
+            <!-- BOTON CV -->
+            <a href="cv.pdf" download
+                class="bg-indigo-600 hover:bg-indigo-700 px-5 py-2 rounded-lg text-sm font-semibold transition">
+                ↓ Descargar CV
+            </a>
+
+        </header>
+
+
+        <!-- SECCION CONTACTO -->
+        <main class="py-16 md:py-24">
+
+            <div class="text-center mb-12">
+
+                <span class="text-blue-500 font-semibold uppercase tracking-widest text-sm">
+                    Contacto
+                </span>
+
+                <h1 class="text-4xl md:text-5xl font-bold mt-4 mb-5">
+                    Hablemos de tu
+                    <span class="text-blue-500">proyecto.</span>
+                </h1>
+
+                <p class="text-slate-400 max-w-xl mx-auto leading-relaxed">
+                    ¿Tienes una idea o proyecto en mente?
+                    Escríbeme y estaré encantado de conocer
+                    más sobre tu propuesta.
+                </p>
+
+            </div>
+
+
+            <!-- FORMULARIO -->
+            <section class="max-w-xl mx-auto bg-slate-900 p-8 md:p-10 rounded-2xl shadow-2xl border border-slate-800">
+
+                <form class="space-y-6">
+
+                    <!-- NOMBRE -->
+                    <div>
+
+                        <label for="nombre"
+                            class="block text-white font-medium mb-2">
+                            Nombre completo
+                        </label>
+
+                        <input
+                            type="text"
+                            name="nombre"
+                            id="nombre"
+                            placeholder="Escribe tu nombre"
+                            required
+                            class="w-full p-3 rounded-lg bg-slate-800 border border-slate-700 text-white outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500 transition">
+
+                    </div>
+
+
+                    <!-- CORREO -->
+                    <div>
+
+                        <label for="correo"
+                            class="block text-white font-medium mb-2">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            name="correo"
+                            id="correo"
+                            placeholder="correo@ejemplo.com"
+                            required
+                            class="w-full p-3 rounded-lg bg-slate-800 border border-slate-700 text-white outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500 transition">
+
+                    </div>
+
+
+                    <!-- ASUNTO -->
+                    <div>
+
+                        <label for="asunto"
+                            class="block text-white font-medium mb-2">
+                            Asunto
+                        </label>
+
+                        <input
+                            type="text"
+                            name="asunto"
+                            id="asunto"
+                            placeholder="Motivo del mensaje"
+                            required
+                            class="w-full p-3 rounded-lg bg-slate-800 border border-slate-700 text-white outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500 transition">
+
+                    </div>
+
+
+                    <!-- MENSAJE -->
+                    <div>
+
+                        <label for="mensaje"
+                            class="block text-white font-medium mb-2">
+                            Mensaje
+                        </label>
+
+                        <textarea
+                            name="mensaje"
+                            id="mensaje"
+                            rows="5"
+                            placeholder="Escribe tu mensaje..."
+                            required
+                            class="w-full p-3 rounded-lg bg-slate-800 border border-slate-700 text-white outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500 resize-none transition"></textarea>
+
+                    </div>
+
+
+                    <!-- BOTON -->
+                    <button
+                        type="submit"
+                        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg transition duration-300 shadow-lg hover:shadow-blue-500/30 hover:-translate-y-1">
+
+                        Enviar mensaje →
+
+                    </button>
+
+                </form>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer class="border-t border-slate-800 py-6 text-center">
+
+            <p class="text-slate-500 text-sm">
+                © 2026 RR - Todos los derechos reservados.
+            </p>
+
+            <p class="text-slate-600 text-xs mt-2">
+                Diseñado con HTML y Tailwind CSS
+            </p>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>

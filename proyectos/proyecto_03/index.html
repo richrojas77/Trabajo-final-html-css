@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onepage siderbar</title>
+    <link rel="stylesheet" href="parte1.css">
+</head>
+<body>
+    <!-- input radio (estados de navegacion) -->
+     <input type="radio" name="navegacion" id="tab-inicio" class="tab-inpunt">
+     <input type="radio" name="navegacion" id="tab-nosotros" class="tab-inpunt">
+     <input type="radio" name="navegacion" id="tab-servicios" class="tab-inpunt">
+     <input type="radio" name="navegacion" id="tab-productos" class="tab-inpunt">
+     <input type="radio" name="navegacion" id="tab-contacto" class="tab-inpunt">
+
+     <!-- header superior -->
+      <header>
+        <div class="logo-area">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdrXwFW6jFtxnBz3uqm0TOvS0FgOXwhbpdL6OxOTprLg&s=10" alt="logo">
+            <h1>Dashboarde web</h1>
+        </div>
+        <div class="header-info">
+            <span>panel de control</span>
+        </div>
+    </header>
+</body>
+</html>
+
+<!-- contenedor principal -->
+ <div class="app-container">
+    <!-- navegacion lateral -->
+     <aside>
+        <h3>menú principal</h3>
+        <label for="tab-inicio" class="tab-label">inicio</label>
+        <label for="tab-nosotros" class="tab-label">nosotros</label>
+        <label for="tab-servicios" class="tab-label">servicios</label>
+        <label for="tab-productos" class="tab-label">productos</label>
+        <label for="tab-contacto" class="tab-label">contacto</label>
+     </aside>
+     <!-- contenedor de informacion(derecha main) -->
+      <main>
+        <div class="content-panel" id="panel-inicio">
+            <h2>Bienvenido</h2>
+            
+        </div>
+        <div class="content-panel" id="panel-nosotros">
+            <h2>Sobre nosotros</h2>
+            <p>En TechNova somos una empresa dedicada al desarrollo de soluciones tecnológicas, diseño de páginas web y creación de software. Nuestro objetivo es ayudar a las personas y empresas a mejorar sus procesos mediante herramientas digitales innovadoras, prácticas y seguras.</p>
+
+            <h3>Misión</h3>
+            <p>Nuestra misión es ofrecer soluciones tecnológicas innovadoras y accesibles que permitan a nuestros clientes optimizar sus procesos, fortalecer su presencia digital y alcanzar sus objetivos mediante servicios de calidad, responsabilidad y compromiso.</p>
+
+        
+            <h3>Visión</h3>
+            <p>Nuestra visión es convertirnos en una empresa líder en el sector tecnológico en Colombia, reconocida por la innovación, la excelencia en nuestros servicios y la confianza de nuestros clientes, contribuyendo al desarrollo digital de las empresas y la sociedad.</p>
+
+            <h2>Nuestro equipo de trabajo</h2>
+
+        <div class="jefes">
+            <div class="img1">
+                <img src="https://neuro-class.com/wp-content/uploads/2022/10/image-56-300x300.png" alt="imagen">
+                <h4>jeffrey dahmer</h4>
+                <span>líder</span>
+            </div>
+
+            <div class="img2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb4155h3Kqp-V5s6QFITRELqBjy0w37qydZ-Xk7hMAAP1vhRsdo7rSK8M&s=10" alt="">
+                <h4>Ed Gein</h4>
+                <span>Diseñador</span>
+            </div>
+
+            <div class="img3">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmS5WsSNNk0Ml037oLkUEln3J9u-7nzsDyPyyH1IhrEw&s=10" alt="">
+                <h4>Pablo Escobar</h4>
+                <span>Diseñador Web</span>
+            </div>
+
+        </div>
+
+        </div>
+        
+            
+        
+        <div class="content-panel" id="panel-servicios">
+            <h2>Nuestros servicios</h2>
+            <p>1. Desarrollo de páginas web
+
+Diseñamos y desarrollamos páginas web modernas, atractivas y adaptables a computadores, tabletas y celulares, para fortalecer la presencia digital de nuestros clientes.<br>
+
+<br>2. Diseño gráfico
+
+Creamos logotipos, publicidad, tarjetas de presentación, banners y contenido visual que permite a las empresas construir una identidad de marca profesional.<br>
+
+<br>3. Mantenimiento de computadores
+
+Ofrecemos diagnóstico, mantenimiento preventivo y correctivo, instalación de programas y optimización de equipos para garantizar su buen funcionamiento.<br>
+
+<br>4. Soporte técnico
+
+Brindamos asistencia técnica para resolver problemas de software, hardware, redes y configuración de equipos informáticos.<br>
+
+<br>5. Asesoría tecnológica
+
+Ayudamos a las empresas a seleccionar e implementar herramientas tecnológicas que mejoren su organización, seguridad y productividad.<br>
+
+</p>
+        </div>
+        <div class="content-panel" id="panel-productos">
+            <h2>productos</h2>
+            <p>Computadores de escritorio: equipos para el hogar, el estudio y el trabajo.<br>
+
+<br>Portátiles: computadores portátiles para estudiantes, profesionales y empresas.<br>
+
+<br>Accesorios: teclados, ratones, audífonos, cámaras web y micrófonos.<br>
+
+<br>Componentes de computador: memorias RAM, discos SSD, fuentes de poder y tarjetas gráficas.<br>
+
+<br>Periféricos: monitores, impresoras y parlantes.<br>
+
+<br>Almacenamiento: memorias USB, discos duros externos y unidades de estado sólido.</p>
+        </div>
+        <div class="content-panel" id="panel-contacto">
+            <h2>contacto</h2>
+            <p>¿Necesitas ayuda con tus equipos tecnológicos? En TechNova Solutions estamos listos para atenderte.
+                <form>
+                    <label for="nombre">nombre</label>
+                    <input type="text" name="nombre" id="nombre">
+                    <label for="asunto">asunto</label>
+                    <input type="text" name="asunto" id="asunto">
+                    <label for="mensaje">mensaje</label>
+                    <input type="text" name="mensaje" id="mensaje">
+                    
+                    
+                    
+                </form><br>
+
+<br>Dirección: Calle 50 # 45-20, Medellín, Colombia.<br>
+
+
+<br>Teléfono: +57 300 123 4567.<br>
+
+<br>Correo electrónico: contacto@technovasolutions.com.<br>
+
+<br>Horario de atención: lunes a viernes, de 8:00 a. m. a 6:00 p. m.; sábados, de 9:00 a. m. a 1:00 p. m.<br>
+
+Redes sociales: Facebook, Instagram y WhatsApp.</p>
+        </div>
+
+        </div>
+      </main>
+ </div>

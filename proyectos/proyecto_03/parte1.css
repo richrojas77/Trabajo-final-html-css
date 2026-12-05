@@ -1,0 +1,182 @@
+/*reset basico*/
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*bloquear el scroll de la pagina en general*/
+html,body{
+    height: 100%;
+    overflow: hidden;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.tab-inpunt{
+    display: none;
+}
+
+header{
+    position: fixed; /*por default es estatic, relative, absolute*/
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #666666;
+    z-index: 100;
+    padding: 0 20px 0 0;
+    box-shadow: 0 2px 5px #666666(255,55,0,0.5);
+}
+.header-info{
+    float: right;
+    height: 100%;
+    line-height: 70px;
+    font-size: 0.9rem;
+    color: white;
+ 
+}
+
+.logo-area{
+    float: left;
+    height: 100%;
+    display: inline-flex;
+    align-items: center; /* alinea elementos */
+    gap: 15px;
+}
+
+.logo-area img{
+        width: 45px;
+        height: 45px;
+        border-radius: 50px;
+        object-fit: cover;
+        border: 2px solid #f2f6f7;
+}
+
+
+/* main container*/
+.app-container{
+    position: absolute;
+    top: 70px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    width: 100%;
+}
+
+/* NAVEGACIÓN */
+aside{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 260px;
+    background-color: aquamarine;
+    border-right:1px solid purple ;
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+aside h3{
+    font-size: 0.9rem;
+    text-transform: uppercase; /*uppercase es mayuscula y lowercasse minuscula*/
+    letter-spacing: 1px;
+    color: brown;
+    padding: 0 20px 10px 20px;
+}
+
+.tab-label{
+    display: block;
+    padding: 12px 20 px;
+    color: #666666;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+    border-left: 4px solid transparent;
+    transition: all 0.2s ease; /* el tiempo que toma en hacer el cambio con el hover*/
+}
+
+.tab-label:hover{
+    background-color: coral;
+    color: black;
+    border-left: #38bdf8 solid 4px;
+}
+
+/*derecha container*/
+
+main{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 260px;
+    right: 0;
+    background-color: #38bdf8;
+    padding: 30 px;
+    overflow: auto;
+}
+
+.content-panel{
+    display: none;
+    background-color: white;
+    padding: 30px;
+    border-radius:12px;
+    box-shadow: 0 4px -1px rgba(0,0,0,0.05);
+    max-width: 100%;
+
+}
+
+.content-panel h2{
+    color: #333
+    ;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.content-panel p{ /*es opcional para el diseño de ustedes*/
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 15px ;
+}
+
+.jefes{
+    display: flex;
+    gap: 300px;
+}
+.jefes img {
+    width: 200px;
+    height: 200px;
+}
+
+
+
+
+
+/* selectores de estado (cambio de vistas)*/
+
+/* estilo para el boton lateral*/
+
+#tab-inicio:checked ~ .app-container aside label[for="tab-inicio"],
+
+#tab-nosotros:checked ~ .app-container aside label[for="tab-nosotros"],
+
+#tab-servicios:checked ~ .app-container aside label[for="tab-servicios"],
+
+#tab-productos:checked ~ .app-container aside label[for="tab-productos"],
+
+#tab-contacto:checked ~ .app-container aside label[for="tab-contacto"]
+{
+    background-color:#f4f6f9;
+    color: #333;
+    border-left-color: #f4f6f9;
+}
+
+#tab-inicio:checked ~ .app-container main #panel-inicio,
+#tab-nosotros:checked ~ .app-container main #panel-nosotros,
+#tab-servicios:checked ~ .app-container main #panel-servicios,
+#tab-productos:checked ~ .app-container main #panel-productos,
+#tab-contacto:checked ~ .app-container main #panel-contacto
+{
+    display: block;
+}

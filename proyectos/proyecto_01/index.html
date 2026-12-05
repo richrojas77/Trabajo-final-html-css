@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Aroma</title>
+    <link rel="stylesheet" href="src/output.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- ENCABEZADO -->
+    <header class="bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <div class="flex items-center gap-3">
+                <span class="text-4xl">☕</span>
+                <h1 class="text-2xl font-bold text-amber-950">
+                    Cafe Aroma
+                </h1>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="text-orange-600 font-semibold border-b-2 border-orange-500 pb-2">Inicio</a>
+                <a href="#" class="hover:text-orange-600">Menu</a>
+                <a href="#" class="hover:text-orange-600">Nosotros</a>
+                <a href="#" class="hover:text-orange-600">Contacto</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- SECCION PRINCIPAL -->
+    <main>
+
+        <section class="bg-orange-50 grid md:grid-cols-2 items-center">
+
+            <div class="px-8 py-12 md:px-16">
+
+                <h2 class="text-4xl md:text-5xl font-bold text-amber-950 mb-4">
+                    El aroma que despierta tus sentidos
+                </h2>
+
+                <p class="text-gray-600 text-lg mb-6">
+                    Cada taza está hecha con granos seleccionados
+                    y pasión por el buen café. Ven y disfruta
+                    la experiencia.
+                </p>
+
+                <a href="#menu"
+                   class="inline-block bg-orange-600 text-white font-bold px-6 py-3 rounded-lg hover:bg-orange-700 transition">
+                    Ver nuestro menu
+                </a>
+
+            </div>
+
+            <div class="h-80 md:h-full">
+                <img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+                    alt="Cafe preparado"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTOS -->
+        <section id="menu" class="max-w-6xl mx-auto px-6 py-8">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+                <!-- PRODUCTO 1 -->
+                <article class="bg-white rounded-xl shadow-md p-2 hover:shadow-lg transition">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+                        alt="Espresso"
+                        class="w-full h-44 object-cover rounded-lg"
+                    >
+
+                    <div class="p-2">
+                        <h3 class="font-bold text-lg">Espresso</h3>
+                        <p class="text-orange-600 font-bold">$1.50</p>
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 2 -->
+                <article class="bg-white rounded-xl shadow-md p-2 hover:shadow-lg transition">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+                        alt="Cappuccino"
+                        class="w-full h-44 object-cover rounded-lg"
+                    >
+
+                    <div class="p-2">
+                        <h3 class="font-bold text-lg">Cappuccino</h3>
+                        <p class="text-orange-600 font-bold">$2.50</p>
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 3 -->
+                <article class="bg-white rounded-xl shadow-md p-2 hover:shadow-lg transition">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555507036-ab1f4038808a"
+                        alt="Croissant"
+                        class="w-full h-44 object-cover rounded-lg"
+                    >
+
+                    <div class="p-2">
+                        <h3 class="font-bold text-lg">Croissant</h3>
+                        <p class="text-orange-600 font-bold">$2.00</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-amber-950 text-white">
+
+        <div class="max-w-6xl mx-auto px-6 py-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- INFORMACION -->
+            <div>
+                <h3 class="text-xl font-bold mb-3">☕ Cafe Aroma</h3>
+                <p class="text-sm text-gray-300">
+                    El lugar perfecto para los amantes del buen café.
+                </p>
+            </div>
+
+
+            <!-- CONTACTO -->
+            <div>
+                <h3 class="font-bold text-lg mb-3">Contáctanos</h3>
+
+                <p class="text-sm mb-2">📍 Calle 123, bello</p>
+                <p class="text-sm mb-2">📞 +57 123456789</p>
+                <p class="text-sm">✉️ hola@cafearoma.com</p>
+
+            </div>
+            <div>
+                <h3 class="font-bold text-lg mb-3">Síguenos</h3>
+                <div class="flex gap-5 text-xl">
+                    <a href="#" class="hover:text-orange-400">● Facebook</a>
+                    <a href="#" class="hover:text-orange-400">◎ Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="bg-black/30 text-center py-4 text-sm">
+            © 2024 Cafe Aroma. Todos los derechos reservados.
+        </div>
+    </footer>
+</body>
+</html>
+
+</body>
+</html>
